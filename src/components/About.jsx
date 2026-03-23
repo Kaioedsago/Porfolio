@@ -1,3 +1,5 @@
+import { stats, education } from '../data/data'
+
 export default function About() {
   return (
     <section className="about" id="about">
@@ -23,19 +25,18 @@ export default function About() {
             </p>
           </div>
 
-          <div className="about-stats">
-            {[
-              { num: '3+', label: 'Anos de Experiência' },
-              { num: '10+', label: 'Projetos Entregues' },
-              { num: '3', label: 'Empresas' },
-              { num: '∞', label: 'Curiosidade' },
-            ].map((s) => (
-              <div className="stat-card" key={s.label}>
-                <span className="stat-num">{s.num}</span>
-                <span className="stat-label">{s.label}</span>
-              </div>
-            ))}
-          </div>
+          <div className="education-box">
+              <h3 className="skills-group-title" style={{ marginTop: '2rem' }}>
+                Formação
+              </h3>
+              {education.map((edu) => (
+                <div className="edu-item" key={edu.course}>
+                  <span className="edu-year">{edu.date}</span>
+                  <p className="edu-course">{edu.course}</p>
+                  <p className="edu-institution">{edu.institution}</p>
+                </div>
+              ))}
+            </div>
         </div>
       </div>
     </section>

@@ -1,34 +1,15 @@
-import { useEffect, useRef } from 'react'
+import { useState, useEffect, useRef } from 'react'
+import { experiences } from '../data/data'
 
-const experiences = [
-  {
-    date: '2023 — Atualmente',
-    title: 'Assistente de Gestão / T.I',
-    company: 'Leroy Merlin Santos',
-    description:
-      'Cuidando de toda parte tecnologia da loja de Santos, desde celulares e notebooks até caixas e impressoras. Atuando também na comunicação visual da loja.',
-    current: true,
-  },
-  {
-    date: '2023 — 2023',
-    title: 'Desenvolvedor Fullstack',
-    company: 'Summer Comunicação',
-    description:
-      'No pouco tempo que passei por lá tive o prazer de ampliar meus conhecimentos, tendo desenvolvido um aplicativo e diversos sites e landing pages.',
-    current: false,
-  },
-  {
-    date: '2022 — 2023',
-    title: 'Instrutor de Informática',
-    company: 'CED Centro de Ensino Digital',
-    description:
-      'Compartilhando conhecimento e incentivando alunos a explorar o mundo digital, desenvolvendo habilidades práticas em tecnologia.',
-    current: false,
-  },
-]
+const ITEMS_PER_PAGE = 3
 
 export default function Experience() {
+  const [visible, setVisible] = useState(ITEMS_PER_PAGE)
   const itemsRef = useRef([])
+
+  function handleVerMais() {
+    setVisible((prev) => prev + ITEMS_PER_PAGE)
+  }
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -39,17 +20,23 @@ export default function Experience() {
       },
       { threshold: 0.2 }
     )
+
     itemsRef.current.forEach((el) => el && observer.observe(el))
     return () => observer.disconnect()
-  }, [])
+  }, [visible]) //
+
+  // Fatia os arrays pra ver só os visisveis 
+  const visibleExperiences = experiences.slice(0, visible)
+  const hasMore = visible < experiences.length
 
   return (
     <section className="experience" id="experience">
       <div className="container">
         <div className="section-label">// experiências</div>
         <h2 className="section-title">Onde já <em>trabalhei</em></h2>
+
         <div className="timeline">
-          {experiences.map((exp, i) => (
+          {visibleExperiences.map((exp, i) => (
             <div
               className="timeline-item"
               key={i}
@@ -68,6 +55,18 @@ export default function Experience() {
             </div>
           ))}
         </div>
+
+        {/* Botão de ver mais só se tiver mais experiencias, se tiver lendo me ajuda ai kkkkk */}
+        {hasMore && (
+          <div className="timeline-more">
+            <button className="timeline-more-btn" onClick={handleVerMais}>
+              Ver mais experiências
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+          </div>
+        )}
       </div>
     </section>
   )

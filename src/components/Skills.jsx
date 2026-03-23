@@ -1,25 +1,5 @@
 import { useEffect, useRef } from 'react'
-
-const hardSkills = [
-  { icon: 'JS', label: 'JavaScript', color: '#F7DF1E' },
-  { icon: 'H5', label: 'HTML5', color: '#E34F26' },
-  { icon: '⚛', label: 'React', color: '#61DAFB' },
-  { icon: '⬢', label: 'Node.js', color: '#339933' },
-  { icon: 'TS', label: 'TypeScript', color: '#3178C6' },
-  { icon: '☕', label: 'Java', color: '#F89820' },
-  { icon: 'C3', label: 'CSS3', color: '#264DE4' },
-  { icon: '~', label: 'Tailwind', color: '#38BDF8' },
-  { icon: '⌥', label: 'GitHub', color: '#ffffff' },
-  { icon: 'Φ', label: 'PHP', color: '#777BB4' },
-]
-
-const softSkills = [
-  'Comunicação assertiva',
-  'Adaptabilidade',
-  'Trabalho em Equipe',
-  'Liderança',
-  'Gestão de Tempo',
-]
+import { hardSkills, softSkills, education } from '../data/data'
 
 export default function Skills() {
   const sectionRef = useRef(null)
@@ -92,16 +72,7 @@ export default function Skills() {
               ))}
             </ul>
 
-            <div className="education-box">
-              <h3 className="skills-group-title" style={{ marginTop: '2rem' }}>
-                Formação
-              </h3>
-              <div className="edu-item">
-                <span className="edu-year">2023 — 2025</span>
-                <p className="edu-course">Análise e Desenvolvimento de Sistemas</p>
-                <p className="edu-institution">Universidade São Judas Tadeu</p>
-              </div>
-            </div>
+            
           </div>
         </div>
       </div>
