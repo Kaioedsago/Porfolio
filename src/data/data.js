@@ -106,10 +106,28 @@ export const education = [
     date: '2023 — 2025',
     course: 'Análise e Desenvolvimento de Sistemas',
     institution: 'Universidade São Judas Tadeu',
-    type: 'Graduação',
+    type: 'graduacao', 
   },
 ]
 
 export const courses = [
-  // { name: 'React do Zero ao Avançado', institution: 'Rocketseat', date: '2024', hours: '40h' },
+  // Edite com seus cursos reais quando tiver
+  {
+    name: 'React do Zero ao Avançado',
+    institution: 'Rocketseat',
+    date: '2024',
+    hours: '40h',
+  },
+  {
+    name: 'Node.js com Express',
+    institution: 'Alura',
+    date: '2023',
+    hours: '32h',
+  },
+  {
+    name: 'TypeScript Completo',
+    institution: 'Udemy',
+    date: '2023',
+    hours: '20h',
+  },
 ]
