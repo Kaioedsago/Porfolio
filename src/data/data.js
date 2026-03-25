@@ -1,122 +1,124 @@
-
-
 export const personal = {
-  name: 'Kaio Eduardo',
-  role: 'FullStack Developer',
-  sub: 'Um Caiçara apaixonado por tecnologia e games',
-  email: 'kaioedsago@email.com',          
-  whatsapp: 'https://wa.me/5513997810411',
-  linkedin: 'https://linkedin.com/in/kaioedsago',
-  github: 'https://github.com/Kaioedsago',
-  instagram: 'https://instagram.com/ka1o.exe',
-}
+  name: "Kaio Eduardo",
+  role: "FullStack Developer",
+  sub: "Um Caiçara apaixonado por tecnologia e games",
+  email: "kaioedsago@email.com",
+  whatsapp: "https://wa.me/5513997810411",
+  linkedin: "https://linkedin.com/in/kaioedsago",
+  github: "https://github.com/Kaioedsago",
+  instagram: "https://instagram.com/ka1o.exe",
+};
 
 export const stats = [
-  {/* num: '3+', label: 'Anos de Experiência' },
+  {
+    /* num: '3+', label: 'Anos de Experiência' },
   { num: '10+', label: 'Projetos Entregues' },
   { num: '3', label: 'Empresas' },
-  { num: '∞', label: 'Curiosidade' */},
-]
+  { num: '∞', label: 'Curiosidade' */
+  },
+];
 
- export const experiences = [
-   {
-     date: '2025 — Atualmente',
-     title: 'Analista de Suporte JR',
-     company: 'Registec',
-     description:
-       'Atuo na parte de suporte dos clientes, ajudando a resolver erros sistemicos e de hardware remotamente e presencialmente. Desenvolvendo tambem automações para melhorar o dia a dia.',
-     techs: ['Redes', 'Hardware', 'Suporte T.I', 'Sistemas'],
-     current: true,
-   },
-   {
-     date: '2025 — 2025',
-     title: 'Analista de T.I',
-     company: 'Colégio Objetivo',
-     description:
-       'Operava na parte de suporte interno do colégio de Praia Grande, cuidava dos acessos, dados e gestão de equipamentos de todo colégio.',
-     techs: ['Redes', 'TOTVS', 'Suporte T.I'],
-     current: false,
-   },
-   {
-     date: '2023 — 2025',
-     title: 'Assistente de Gestão / T.I',
-     company: 'Leroy Merlin Santos',
-     description:
-       'Cuidando de toda parte tecnologia da loja de Santos, desde celulares e notebooks até caixas e impressoras. Atuando também na comunicação visual da loja.',
-     techs: ['Redes', 'Hardware', 'SAP', 'Suporte T.I', 'Comunicação Visual'],
-     current: false,
-   },
-   {
-     date: '2023 — 2023',
-     title: 'Desenvolvedor Fullstack',
-     company: 'Summer Comunicação',
-     description:
-       'No pouco tempo que passei por lá tive o prazer de ampliar meus conhecimentos, tendo desenvolvido um aplicativo e diversos sites e landing pages.',
-     techs: ['React', 'React Native', 'Node.js', 'CSS'],
-     current: false,
-   },
-   {
-     date: '2022 — 2023',
-     title: 'Instrutor de Informática',
-     company: 'CED Centro de Ensino Digital',
-     description:
-       'Compartilhando conhecimento e incentivando alunos a explorar o mundo digital, desenvolvendo habilidades práticas em tecnologia.',
-     techs: ['Didática', 'Office', 'Internet', 'Lógica de Programação'],
-     current: false,
-   },
- ]
+export const experiences = [
+  {
+    date: "2025 — Atualmente",
+    title: "Analista de Suporte JR",
+    company: "Registec",
+    description:
+      "Atuo na parte de suporte dos clientes, ajudando a resolver erros sistemicos e de hardware remotamente e presencialmente. Desenvolvendo tambem automações para melhorar o dia a dia.",
+    techs: ["Redes", "Hardware", "Suporte T.I", "Sistemas"],
+    current: true,
+  },
+  {
+    date: "2025 — 2025",
+    title: "Analista de T.I",
+    company: "Colégio Objetivo",
+    description:
+      "Operava na parte de suporte interno do colégio de Praia Grande, cuidava dos acessos, dados e gestão de equipamentos de todo colégio.",
+    techs: ["Redes", "TOTVS", "Suporte T.I"],
+    current: false,
+  },
+  {
+    date: "2023 — 2025",
+    title: "Assistente de Gestão / T.I",
+    company: "Leroy Merlin Santos",
+    description:
+      "Cuidando de toda parte tecnologia da loja de Santos, desde celulares e notebooks até caixas e impressoras. Atuando também na comunicação visual da loja.",
+    techs: ["Redes", "Hardware", "SAP", "Suporte T.I", "Comunicação Visual"],
+    current: false,
+  },
+  {
+    date: "2023 — 2023",
+    title: "Desenvolvedor Fullstack",
+    company: "Summer Comunicação",
+    description:
+      "No pouco tempo que passei por lá tive o prazer de ampliar meus conhecimentos, tendo desenvolvido um aplicativo e diversos sites e landing pages.",
+    techs: ["React", "React Native", "Node.js", "CSS"],
+    current: false,
+  },
+  {
+    date: "2022 — 2023",
+    title: "Instrutor de Informática",
+    company: "CED Centro de Ensino Digital",
+    description:
+      "Compartilhando conhecimento e incentivando alunos a explorar o mundo digital, desenvolvendo habilidades práticas em tecnologia.",
+    techs: ["Didática", "Office", "Internet", "Lógica de Programação"],
+    current: false,
+  },
+];
 
-
- export const projects = [
-   {
-     icon: 'Bot',
-     tag: 'bot',
-     category: 'Bot',
-     title: 'Uga-Bot',
-     description: 'Bot conectado ao meu numero de whatsapp para criar figurinhas com imagens que enviam no grupo.',
-     techs: ['React', 'Node', 'MySQL'],
-     github: 'https://github.com/kaedsago/projeto',
-     demo: '',
-   },
- ]
+export const projects = [
+  {
+    icon: "Uga-Bot",
+    tag: "bot",
+    category: "bot",
+    title: "Bot de Figurinhas.",
+    description:
+      "Bot conectado ao meu numero de whatsapp para criar figurinhas com imagens enviadas ou respondidas com uga-bot.",
+    techs: ["Javascript", "Node", "Railway"],
+    github: "https://github.com/Kaioedsago/uga-bot",
+    demo: "",
+  },
+];
 
 export const hardSkills = [
-  { icon: 'JS', label: 'JavaScript', color: '#F7DF1E' },
-  { icon: 'H5', label: 'HTML5',      color: '#E34F26' },
-  { icon: '⚛',  label: 'React',      color: '#61DAFB' },
-  { icon: '⬢',  label: 'Node.js',    color: '#339933' },
-  { icon: 'TS', label: 'TypeScript', color: '#3178C6' },
-  { icon: '☕', label: 'Java',       color: '#F89820' },
-  { icon: 'C3', label: 'CSS3',       color: '#264DE4' },
-  { icon: '~',  label: 'Tailwind',   color: '#38BDF8' },
-  { icon: '⌥',  label: 'GitHub',     color: '#ffffff' },
-  { icon: 'Φ',  label: 'PHP',        color: '#777BB4' },
-]
+  { icon: "js", label: "JavaScript", color: "#F7DF1E" },
+  { icon: "html", label: "HTML5", color: "#E34F26" },
+  { icon: "react", label: "React", color: "#61DAFB" },
+  { icon: "nodejs", label: "Node.js", color: "#339933" },
+  { icon: "ts", label: "TypeScript", color: "#3178C6" },
+  { icon: "mysql", label: "MySql", color: "#a19c9c" },
+  { icon: "css", label: "CSS3", color: "#264DE4" },
+  { icon: "github", label: "GitHub", color: "#ffffff" },
+];
 
 export const softSkills = [
-  'Comunicação assertiva',
-  'Adaptabilidade',
-  'Trabalho em Equipe',
-  'Liderança',
-  'Gestão de Tempo',
-]
+  "Comunicação",
+  "Adaptabilidade",
+  "Trabalho em Equipe",
+  "Liderança",
+  "Gestão de Tempo",
+];
 
 export const education = [
   {
-    date: '2023 — 2025',
-    course: 'Análise e Desenvolvimento de Sistemas',
-    institution: 'Universidade São Judas Tadeu',
-    type: 'graduacao', 
+    date: "2023 — 2026",
+    course: "Análise e Desenvolvimento de Sistemas",
+    institution: "Universidade São Judas Tadeu",
+    type: "graduacao",
   },
-]
+];
 
 export const courses = [
-  // Edite com seus cursos reais quando tiver
   {
-    name: 'React, Typescript e Next.js do Zero ao Avançado',
-    institution: 'Origamid',
-    date: '2025',
-    hours: '40h',
+    name: "React, Typescript e Next.js do Zero ao Avançado",
+    institution: "Origamid",
+    date: "2025",
+    hours: "40h",
   },
-  
-]
+   {
+    name: "Introdução à Ciência de Dados",
+    institution: "FGV",
+    date: "2026",
+    hours: "60h",
+  },
+];

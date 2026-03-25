@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { personal } from '../data/data'
 import fotoPerfil from '../imgs/perfil.png';
 
-const roles = ['FullStack Developer', 'Frontend Developer', 'Backend Developer', 'Tech Enthusiast']
+const roles = ['FullStack Developer', 'Frontend Developer', 'Backend Developer', 'Entusiasta']
 
 export default function Hero() {
   const roleRef = useRef(null)
@@ -47,7 +47,7 @@ export default function Hero() {
       </div>
 
       <div className="hero-content">
-        <span className="hero-tag">Hi, I'm</span>
+        <span className="hero-tag">Olá, me chamo</span>
         <h1 className="hero-name">Kaio<br />Eduardo</h1>
         <p className="hero-role" ref={roleRef}>FullStack Developer</p>
         <p className="hero-sub">{personal.sub}</p>

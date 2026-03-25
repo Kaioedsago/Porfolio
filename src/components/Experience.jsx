@@ -49,7 +49,7 @@ export default function Experience() {
                 <span className="timeline-company">{exp.company}</span>
                 <p>{exp.description}</p>
                 {exp.current && (
-                  <span className="timeline-badge current">Em andamento</span>
+                  <span className="timeline-badge current">Atual</span>
                 )}
               </div>
             </div>
