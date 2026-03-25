@@ -1,7 +1,7 @@
  import { useState } from 'react'
  import { projects } from '../data/data'
 
- const filters = ['all', 'web', 'mobile', 'desktop']
+ const filters = ['all', 'web', 'bot',]
 
  export default function Projects() {
    const [active, setActive] = useState('all')

@@ -69,14 +69,14 @@ export const stats = [
 
  export const projects = [
    {
-     icon: '🌐',
-     tag: 'Web',
-     category: 'web',
-     title: 'Nome do Projeto',
-     description: 'Descrição curta do que o projeto faz.',
+     icon: 'Bot',
+     tag: 'bot',
+     category: 'Bot',
+     title: 'Uga-Bot',
+     description: 'Bot conectado ao meu numero de whatsapp para criar figurinhas com imagens que enviam no grupo.',
      techs: ['React', 'Node', 'MySQL'],
      github: 'https://github.com/kaedsago/projeto',
-     demo: 'https://projeto.vercel.app',
+     demo: '',
    },
  ]
 
@@ -113,21 +113,10 @@ export const education = [
 export const courses = [
   // Edite com seus cursos reais quando tiver
   {
-    name: 'React do Zero ao Avançado',
-    institution: 'Rocketseat',
-    date: '2024',
+    name: 'React, Typescript e Next.js do Zero ao Avançado',
+    institution: 'Origamid',
+    date: '2025',
     hours: '40h',
   },
-  {
-    name: 'Node.js com Express',
-    institution: 'Alura',
-    date: '2023',
-    hours: '32h',
-  },
-  {
-    name: 'TypeScript Completo',
-    institution: 'Udemy',
-    date: '2023',
-    hours: '20h',
-  },
+  
 ]
