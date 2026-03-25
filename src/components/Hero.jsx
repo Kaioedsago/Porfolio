@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { personal } from '../data/data'
+import fotoPerfil from '../imgs/perfil.png';
 
 const roles = ['FullStack Developer', 'Frontend Developer', 'Backend Developer', 'Tech Enthusiast']
 
@@ -83,7 +84,7 @@ export default function Hero() {
 
       <div className="hero-photo">
         <div className="photo-frame">
-          <div className="photo-placeholder">KE</div>
+          <img src={fotoPerfil} alt="Minha foto profissional"  className="photo-img" />
         </div>
       </div>
 
